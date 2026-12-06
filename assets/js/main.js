@@ -1,11 +1,8 @@
-// Theme is applied by an inline script at the top of <body> to avoid a flash of the light theme.
-function toggleTheme() {
-  document.body.classList.toggle('dark-mode');
-  try { localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light'); } catch (e) {}
-}
-
 function toggleNav() {
-  document.getElementById('navLinks').classList.toggle('open');
+  var nav = document.getElementById('navLinks');
+  var open = nav.classList.toggle('open');
+  var btn = document.querySelector('.nav-hamburger');
+  if (btn) btn.setAttribute('aria-expanded', String(open));
 }
 
 (function () {
@@ -14,7 +11,7 @@ function toggleNav() {
   document.addEventListener('DOMContentLoaded', function () {
     markActiveNav();
     addScrollChrome();
-    setupCurveLegend();
+    setupInstrument();
     setupSectionPills();
     loadPublications();
     setupReveal();
@@ -62,39 +59,60 @@ function toggleNav() {
     update();
   }
 
-  // ---------- Hero chart: highlight a model ----------
-  function setupCurveLegend() {
-    var svg = document.querySelector('.curve-svg');
-    var chips = document.querySelectorAll('.curve-legend .chip');
-    if (!svg || !chips.length) return;
-    var pinned = null;
+  // ---------- Hero instrument: severity -> confidence advantage ----------
+  function setupInstrument() {
+    var box = document.getElementById('instrument');
+    if (!box) return;
+    var rows = Array.prototype.slice.call(box.querySelectorAll('.bar-row'));
+    var btns = Array.prototype.slice.call(box.querySelectorAll('.sev'));
+    var label = document.getElementById('sevLabel');
+    var replay = document.getElementById('replay');
+    var timer = null;
 
-    function show(name) {
-      svg.classList.toggle('has-focus', !!name);
-      svg.querySelectorAll('.series').forEach(function (g) {
-        g.classList.toggle('focus', g.getAttribute('data-series') === name);
+    function set(sev) {
+      rows.forEach(function (r) {
+        var v = parseFloat(r.getAttribute('data-values').split(',')[sev]);
+        var neg = v < 0;
+        var fill = r.querySelector('.bar-fill');
+        var val = r.querySelector('.bar-val');
+        fill.className = 'bar-fill ' + (neg ? 'neg' : 'pos');
+        fill.style.width = Math.min(50, Math.abs(v) / 0.021 * 50).toFixed(1) + '%';
+        val.className = 'bar-val ' + (neg ? 'neg' : 'pos');
+        val.textContent = (neg ? '\u2212' : '+') + Math.abs(v).toFixed(4);
+        r.classList.toggle('flipped', neg);
       });
-      chips.forEach(function (c) {
-        c.setAttribute('aria-pressed', String(c.getAttribute('data-series') === pinned));
+      btns.forEach(function (b, i) {
+        b.classList.toggle('on', i === sev);
+        b.setAttribute('aria-pressed', String(i === sev));
       });
+      if (label) label.textContent = sev;
     }
-    chips.forEach(function (c) {
-      var name = c.getAttribute('data-series');
-      c.addEventListener('mouseenter', function () { if (!pinned) show(name); });
-      c.addEventListener('mouseleave', function () { if (!pinned) show(null); });
-      c.addEventListener('click', function () {
-        pinned = pinned === name ? null : name;
-        show(pinned);
-      });
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function play() {
+      stop();
+      var s = 0; set(0);
+      timer = setInterval(function () {
+        s++;
+        if (s > 5) { stop(); return; }
+        set(s);
+      }, 1100);
+    }
+    btns.forEach(function (b, i) {
+      b.addEventListener('click', function () { stop(); set(i); });
     });
-    svg.querySelectorAll('.series').forEach(function (g) {
-      var name = g.getAttribute('data-series');
-      g.style.cursor = 'pointer';
-      g.addEventListener('click', function () {
-        pinned = pinned === name ? null : name;
-        show(pinned);
-      });
-    });
+    if (replay) replay.addEventListener('click', play);
+
+    set(0);
+    if (reduceMotion) return;
+    // Sweep through the severities once, the first time the chart is on screen.
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        if (es[0].isIntersecting) { io.disconnect(); setTimeout(play, 600); }
+      }, { threshold: 0.5 });
+      io.observe(box);
+    } else {
+      setTimeout(play, 800);
+    }
   }
 
   // ---------- Sticky section pills with active highlighting ----------
