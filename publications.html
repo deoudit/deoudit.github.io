@@ -3,7 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Publications — Udit Deo</title>
+  <title>Publications | Udit Deo</title>
+  <meta name="description" content="Publications by Udit Deo: computer vision under distribution shift (ICVGIP 2026) and fuzzy systems and optimization (Soft Computing, ICAIA, CICTN)." />
+  <meta name="author" content="Udit Deo" />
+  <link rel="canonical" href="https://deoudit.github.io/publications.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Publications | Udit Deo" />
+  <meta property="og:description" content="Publications by Udit Deo: computer vision under distribution shift (ICVGIP 2026) and fuzzy systems and optimization (Soft Computing, ICAIA, CICTN)." />
+  <meta property="og:url" content="https://deoudit.github.io/publications.html" />
+  <meta property="og:image" content="https://deoudit.github.io/assets/images/profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -12,6 +22,7 @@
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.body.classList.add('dark-mode');}catch(e){}</script>
 
   <header class="navbar">
     <div class="navbar-inner">
@@ -20,9 +31,9 @@
         <a href="index.html">Home</a>
         <a href="bio.html">About</a>
         <a href="publications.html">Publications</a>
-        <a href="cv.html">Resume</a>
+        <a href="cv.html">CV</a>
       </nav>
-      <div style="display:flex;align-items:center;gap:4px;">
+      <div class="nav-actions">
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
           <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
         </button>
@@ -31,100 +42,60 @@
     </div>
   </header>
 
-<div class="page">
+  <main class="page">
 
-  <section class="hero">
-    <h2>Publications</h2>
-    <div class="hero-rule"></div>
-  </section>
+    <section class="hero">
+      <h2>Publications</h2>
+      <div class="hero-rule"></div>
+      <p>See also <a href="https://scholar.google.com/citations?user=uTstNTMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+    </section>
 
-  <!-- Journal Publications -->
-  <section class="section">
-    <h3><i class="fas fa-book-open"></i> Journal Publications</h3>
-
-    <div class="pub-item">
-      <div class="pub-title">
-        CAST: A Novel Cost-Aware Segmentation Tree for Optimized Temporal Quality Analysis of Fuzzy Systems
+    <section class="section">
+      <h3><i class="fas fa-eye"></i> Computer Vision</h3>
+      <div class="pub-item">
+        <div class="pub-venue">ICVGIP 2026</div>
+        <div class="pub-title">Calibration Decides: Adaptive Computation&rsquo;s Controller Signal Inverts under Distribution Shift</div>
+        <div class="pub-meta"><strong>Udit Deo</strong>, Balasubramanian Raman</div>
+        <div class="pub-where">Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP), December 2026 &middot; Accepted, to appear</div>
+        <p class="pub-tldr">Confidence-guided token merging becomes worse than random under distribution shift, but only for models whose calibration degrades.</p>
       </div>
-      <div class="pub-meta">
-        Udit Deo, J. K. Jain, M. M. S. Beg · Soft Computing · Published
+    </section>
+
+    <section class="section">
+      <h3><i class="fas fa-project-diagram"></i> Fuzzy Systems &amp; Optimization</h3>
+      <div class="pub-item">
+        <div class="pub-venue">Soft Computing 2026</div>
+        <div class="pub-title">CAST: A Novel Cost-Aware Segmentation Tree for Optimized Temporal Quality Analysis of Fuzzy Systems</div>
+        <div class="pub-meta"><strong>Udit Deo</strong>, J. K. Jain, M. M. S. Beg</div>
+        <div class="pub-where">Soft Computing (Springer), 2026 &middot; Journal</div>
+        <div class="pub-links"><a href="https://doi.org/10.1007/s00500-026-11565-8" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> DOI</a></div>
       </div>
-      <a
-        href="https://doi.org/10.1007/s00500-026-11565-8"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <i class="fas fa-external-link-alt"></i> DOI
-      </a>
-    </div>
-
-  </section>
-
-  <!-- Conference Publications -->
-  <section class="section">
-    <h3><i class="fas fa-users"></i> Conference Publications</h3>
-
-<div class="pub-item">
-  <div class="pub-title">
-    Calibration Decides: Adaptive Computation’s Controller Signal
-Inverts under Distribution Shift
-  </div>
-  <div class="pub-meta">
-    Udit Deo, Balasubramanian Raman · ICVGIP 2026 · Accepted (forthcoming)
-  </div>
-</div>
-    
-    <div class="pub-item">
-      <div class="pub-title">
-        A New Approach to Fuzzy Relation Inequalities: Effects of Variable
-        Absence and Weighted Composition
+      <div class="pub-item">
+        <div class="pub-venue">ICAIA 2025</div>
+        <div class="pub-title">A New Approach to Fuzzy Relation Inequalities: Effects of Variable Absence and Weighted Composition</div>
+        <div class="pub-meta"><strong>Udit Deo</strong>, J. K. Jain, M. M. S. Beg</div>
+        <div class="pub-where">International Conference on Artificial Intelligence and its Application (ICAIA), 2025, pp. 127&ndash;138</div>
+        <div class="pub-links"><a href="https://doi.org/10.1007/978-981-95-0493-0_10" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> DOI</a></div>
       </div>
-      <div class="pub-meta">
-        Udit Deo, J. K. Jain, M. M. S. Beg · ICAIA 2025 · Published
+      <div class="pub-item">
+        <div class="pub-venue">CICTN 2025</div>
+        <div class="pub-title">Advances in Fuzzy Relation Inequalities and Optimization Techniques</div>
+        <div class="pub-meta"><strong>Udit Deo</strong>, J. K. Jain, M. M. S. Beg</div>
+        <div class="pub-where">International Conference on Computational Intelligence, Communication Technology and Networking (CICTN), 2025, pp. 833&ndash;838</div>
+        <div class="pub-links"><a href="https://doi.org/10.1109/CICTN64563.2025.10932336" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> DOI</a></div>
       </div>
-      <a
-        href="https://link.springer.com/chapter/10.1007/978-981-95-0493-0_10"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <i class="fas fa-external-link-alt"></i> DOI
-      </a>
-    </div>
+    </section>
 
-    <div class="pub-item">
-      <div class="pub-title">
-        Advances in Fuzzy Relation Inequalities and Optimization Techniques
+    <section class="section">
+      <h3><i class="fas fa-lightbulb"></i> Patent</h3>
+      <div class="patent-box">
+        <strong>A Device for Producing Electricity Using Roof Air Ventilator</strong><br />
+        Design No. 440258-001 &middot; Granted by IP India &middot; 7 April 2025
       </div>
-      <div class="pub-meta">
-        Udit Deo, J. K. Jain, M. M. S. Beg · CICTN 2025 · Published
-      </div>
-      <a
-        href="https://ieeexplore.ieee.org/document/10932336"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <i class="fas fa-external-link-alt"></i> DOI
-      </a>
-    </div>
-  </section>
+    </section>
 
-  <!-- Patent -->
-  <section class="section">
-    <h3><i class="fas fa-certificate"></i> Patent</h3>
+  </main>
 
-    <div class="patent-box">
-      <p>
-        <strong>
-          A Device for Producing Electricity Using Roof Air Ventilator
-        </strong>
-        <br />
-        Design No. 440258-001 · Granted by IP India · 07 April 2025
-      </p>
-    </div>
-  </section>
-
-</div>
-
-  <footer class="footer">&copy; 2025 Udit Deo</footer>
+  <footer class="footer">&copy; 2026 Udit Deo &middot; Last updated December 2026</footer>
 </body>
 </html>

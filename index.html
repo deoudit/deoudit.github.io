@@ -3,15 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Udit Deo — Researcher &amp; Engineer</title>
+  <title>Udit Deo | PhD Scholar, IIT Roorkee</title>
+  <meta name="description" content="Udit Deo is a PhD scholar at IIT Roorkee working on reliable computer vision under distribution shift: calibration, adaptive computation and test-time adaptation. Incoming JST LOTUS Fellow at Osaka Metropolitan University." />
+  <meta name="author" content="Udit Deo" />
+  <link rel="canonical" href="https://deoudit.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Udit Deo | PhD Scholar, IIT Roorkee" />
+  <meta property="og:description" content="Udit Deo is a PhD scholar at IIT Roorkee working on reliable computer vision under distribution shift: calibration, adaptive computation and test-time adaptation. Incoming JST LOTUS Fellow at Osaka Metropolitan University." />
+  <meta property="og:url" content="https://deoudit.github.io/" />
+  <meta property="og:image" content="https://deoudit.github.io/assets/images/profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
   <script src="assets/js/main.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Udit Deo","url":"https://deoudit.github.io","image":"https://deoudit.github.io/assets/images/profile.jpg",
+   "jobTitle":"PhD Scholar","affiliation":{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Roorkee"},
+   "alumniOf":["Maulana Azad National Institute of Technology Bhopal","Shri Mata Vaishno Devi University"],
+   "knowsAbout":["Computer vision","Distribution shift","Calibration","Adaptive computation","Test-time adaptation","Vision-language models"],
+   "sameAs":["https://github.com/deoudit","https://linkedin.com/in/deoudit98","https://scholar.google.com/citations?user=uTstNTMAAAAJ"]}
+  </script>
 </head>
 <body>
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.body.classList.add('dark-mode');}catch(e){}</script>
 
   <header class="navbar">
     <div class="navbar-inner">
@@ -20,9 +38,9 @@
         <a href="index.html">Home</a>
         <a href="bio.html">About</a>
         <a href="publications.html">Publications</a>
-        <a href="cv.html">Resume</a>
+        <a href="cv.html">CV</a>
       </nav>
-      <div style="display:flex;align-items:center;gap:4px;">
+      <div class="nav-actions">
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
           <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
         </button>
@@ -31,62 +49,74 @@
     </div>
   </header>
 
-  <div class="page">
+  <main class="page">
 
     <section class="hero">
       <div class="hero-row">
         <div class="hero-text">
-          <h1>Researcher, builder, thinker.</h1>
+          <h1>Udit Deo</h1>
+          <p class="hero-sub">PhD Scholar &middot; IIT Roorkee</p>
           <div class="hero-rule"></div>
-          <p>PhD Candidate at IIT Roorkee investigating how vision models can generalize, adapt, and remain robust beyond the distributions they were trained on.</p>
+          <p>I study when vision and vision-language models can be trusted under distribution shift: when to rely on their own confidence, when to spend more computation, and when to adapt at test time.</p>
+          <p>I work with <a href="https://faculty.iitr.ac.in/cs/bala/" target="_blank" rel="noopener">Prof. R. Balasubramanian</a> at the Machine Vision and Intelligence Lab, IIT Roorkee. From January 2027 I will be a <span class="highlight">JST LOTUS Fellow</span> at Osaka Metropolitan University, hosted by Prof. Masakazu Iwamura.</p>
           <div class="socials">
-            <a href="mailto:uditdeo1670@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-            <a href="https://github.com/deoudit" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-            <a href="https://linkedin.com/in/deoudit98" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="https://scholar.google.com/citations?user=uTstNTMAAAAJ&hl=en" target="_blank"><i class="fas fa-graduation-cap"></i> Scholar</a>
+            <a href="mailto:udit_d@cs.iitr.ac.in"><i class="fas fa-envelope"></i> Email</a>
+            <a href="https://scholar.google.com/citations?user=uTstNTMAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Scholar</a>
+            <a href="https://github.com/deoudit" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://linkedin.com/in/deoudit98" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="assets/github_profile_resume.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> CV</a>
           </div>
         </div>
-        <img src="assets/images/profile.jpg" class="profile-img" alt="Udit Deo" />
+        <img src="assets/images/profile.jpg" class="profile-img" alt="Portrait of Udit Deo" width="120" height="120" />
       </div>
     </section>
 
-    <blockquote class="motto">
-      "Build systems that are not just smart, but also explainable and ethical."
-    </blockquote>
+    <section class="section">
+      <h3><i class="fas fa-bullhorn"></i> News</h3>
+      <ul class="news-list">
+        <li><span class="news-date">Jan 2027</span><span>Starting a one-year research stay at <strong>Osaka Metropolitan University</strong>, Japan, as a JST LOTUS Fellow.</span></li>
+        <li><span class="news-date">Dec 2026</span><span>Presenting <em>Calibration Decides</em> at <strong>ICVGIP 2026</strong> (22&ndash;24 December).</span></li>
+        <li><span class="news-date">Oct 2026</span><span><em>Calibration Decides</em> accepted at <strong>ICVGIP 2026</strong>.</span></li>
+        <li><span class="news-date">Oct 2026</span><span>Selected for the <strong>JST LOTUS Programme Fellowship</strong> (Japan Science and Technology Agency).</span></li>
+        <li><span class="news-date">2026</span><span><em>CAST</em> published in <strong>Soft Computing</strong> (Springer).</span></li>
+        <li><span class="news-date">Jul 2025</span><span>Joined the PhD programme in CSE at <strong>IIT Roorkee</strong>.</span></li>
+      </ul>
+    </section>
 
-    <section class="cards">
-      <div class="card">
-        <h4><i class="fas fa-flask"></i> Research</h4>
-        <p>Robust visual recognition, test-time adaptation, and domain generalization.</p>
-      </div>
-      <div class="card">
-        <h4><i class="fas fa-briefcase"></i> Industry</h4>
-        <p>2 years at Amdocs — C++, Python, automation.</p>
-      </div>
-      <div class="card">
-        <h4><i class="fas fa-award"></i> Highlights</h4>
-        <p>JST-Lotus Fellowship 2026, UGC-JRF, GATE CS &amp; DA, granted patent.</p>
+    <section class="section">
+      <h3><i class="fas fa-flask"></i> Research</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>Calibration &amp; adaptive computation</h4>
+          <p>Why confidence-driven efficiency methods break under shift, and controllers that decide when extra compute is worth it.</p>
+        </div>
+        <div class="card">
+          <h4>Test-time adaptation</h4>
+          <p>Anchoring adaptation of dense prediction models with diffusion semantic priors (JST LOTUS project).</p>
+        </div>
+        <div class="card">
+          <h4>Reliable vision-language models</h4>
+          <p>Whether confidence in compact VLMs still tells us which answers to trust when inputs shift.</p>
+        </div>
       </div>
     </section>
 
-    <div class="buttons">
-      <a href="publications.html" class="btn btn-fill"><i class="fas fa-book-open"></i> Publications</a>
-      <a href="cv.html" class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
-    </div>
+    <section class="section">
+      <h3><i class="fas fa-star"></i> Featured paper</h3>
+      <div class="pub-item featured">
+        <div class="pub-venue">ICVGIP 2026</div>
+        <div class="pub-title">Calibration Decides: Adaptive Computation&rsquo;s Controller Signal Inverts under Distribution Shift</div>
+        <div class="pub-meta"><strong>Udit Deo</strong>, Balasubramanian Raman</div>
+        <p class="pub-tldr">Under ImageNet-C corruption, confidence-guided token merging on ViTs becomes <em>worse than random</em> on up to 93% of corruption types at the highest severity, but only for backbones whose calibration degrades. The effect carries over to EViT and to segmentation under real adverse weather (ACDC).</p>
+      </div>
+      <div class="buttons">
+        <a href="publications.html" class="btn btn-fill"><i class="fas fa-book-open"></i> All publications</a>
+        <a href="cv.html" class="btn btn-outline"><i class="fas fa-file-alt"></i> View CV</a>
+      </div>
+    </section>
 
-    <div class="badge">
-      <span class="label">Visitors</span>
-      <span class="count" id="visits">—</span>
-    </div>
-    <script async>
-      fetch('https://abacus.jasoncameron.dev/hit/deoudit.github.io/visits')
-        .then(function(r){return r.json()})
-        .then(function(d){document.getElementById('visits').textContent=d.value.toLocaleString()})
-        .catch(function(){document.getElementById('visits').textContent='n/a'});
-    </script>
+  </main>
 
-  </div>
-
-  <footer class="footer">&copy; 2025 Udit Deo</footer>
+  <footer class="footer">&copy; 2026 Udit Deo &middot; Last updated December 2026</footer>
 </body>
 </html>

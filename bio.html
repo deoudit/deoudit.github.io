@@ -3,7 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About — Udit Deo</title>
+  <title>About | Udit Deo</title>
+  <meta name="description" content="About Udit Deo: PhD scholar at IIT Roorkee (Machine Vision and Intelligence Lab), research, education, fellowships, teaching and experience." />
+  <meta name="author" content="Udit Deo" />
+  <link rel="canonical" href="https://deoudit.github.io/bio.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About | Udit Deo" />
+  <meta property="og:description" content="About Udit Deo: PhD scholar at IIT Roorkee (Machine Vision and Intelligence Lab), research, education, fellowships, teaching and experience." />
+  <meta property="og:url" content="https://deoudit.github.io/bio.html" />
+  <meta property="og:image" content="https://deoudit.github.io/assets/images/profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -12,6 +22,7 @@
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.body.classList.add('dark-mode');}catch(e){}</script>
 
   <header class="navbar">
     <div class="navbar-inner">
@@ -20,9 +31,9 @@
         <a href="index.html">Home</a>
         <a href="bio.html">About</a>
         <a href="publications.html">Publications</a>
-        <a href="cv.html">Resume</a>
+        <a href="cv.html">CV</a>
       </nav>
-      <div style="display:flex;align-items:center;gap:4px;">
+      <div class="nav-actions">
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
           <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
         </button>
@@ -31,96 +42,124 @@
     </div>
   </header>
 
-  <div class="page">
+  <main class="page">
 
     <section class="hero">
-      <h2>About me</h2>
+      <h2>About</h2>
       <div class="hero-rule"></div>
-      <p>
-        PhD Candidate at IIT Roorkee with an M.Tech from MANIT Bhopal (9.53 GPA).
-        UGC-NET JRF awardee and dual GATE qualifier with two years of industry experience
-        at Amdocs and a granted design patent. My work bridges machine learning,
-        soft computing, and decision systems.
-      </p>
+      <p>I am a PhD scholar in Computer Science and Engineering at IIT Roorkee, advised by <a href="https://faculty.iitr.ac.in/cs/bala/" target="_blank" rel="noopener">Prof. R. Balasubramanian</a> in the Machine Vision and Intelligence Lab. My research asks when vision and vision-language models can be trusted under distribution shift, and how they should decide whether to spend more computation or adapt at test time.</p>
+      <p>Before my PhD, I completed an M.Tech at MANIT Bhopal (2nd rank) working on fuzzy relation inequalities and multi-objective optimization, and spent two years as a software engineer at Amdocs.</p>
     </section>
 
-    <!-- Education -->
+    <section class="section">
+      <h3><i class="fas fa-microscope"></i> Research</h3>
+      <ul class="compact-list">
+        <li>
+          <span class="title">Reliable Adaptive Computation under Distribution Shift</span>
+          <span class="meta">IIT Roorkee &middot; 2025&ndash;Present</span>
+          <div class="detail">Showed that confidence-guided token merging on frozen ViTs becomes worse than random under corruption, traced it to shift-induced miscalibration, and proposed a shift-aware controller (ICVGIP 2026). Now extending to compact VLMs and a value-of-computation router with conformal risk control.</div>
+        </li>
+        <li>
+          <span class="title">Anchoring Test-Time Adaptation with Diffusion Semantic Priors for Robust Dense Visual Understanding</span>
+          <span class="meta">Osaka Metropolitan University &middot; Jan 2027&ndash;Jan 2028 (upcoming)</span>
+          <div class="detail">JST LOTUS research stay hosted by Prof. Masakazu Iwamura.</div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h3><i class="fas fa-tags"></i> Research interests</h3>
+      <div class="tags">
+        <span class="tag">Distribution Shift &amp; Robustness</span>
+        <span class="tag">Calibration &amp; Uncertainty</span>
+        <span class="tag">Adaptive Computation</span>
+        <span class="tag">Test-Time Adaptation</span>
+        <span class="tag">Vision-Language Models</span>
+        <span class="tag">Conformal Risk Control</span>
+      </div>
+    </section>
+
     <section class="section">
       <h3><i class="fas fa-graduation-cap"></i> Education</h3>
       <ul class="compact-list">
         <li>
           <span class="title">PhD in Computer Science and Engineering</span>
-          <span class="meta">IIT Roorkee · 2025–Present · CGPA 8.14</span>
+          <span class="meta">IIT Roorkee &middot; 2025&ndash;Present &middot; CGPA 8.14</span>
+          <div class="detail">Advisor: <a href="https://faculty.iitr.ac.in/cs/bala/" target="_blank" rel="noopener">Prof. R. Balasubramanian</a></div>
         </li>
         <li>
           <span class="title">M.Tech in Software Engineering</span>
-          <span class="meta">MANIT Bhopal · 2023–2025 · CGPA 9.53</span>
+          <span class="meta">MANIT Bhopal &middot; 2023&ndash;2025 &middot; CGPA 9.53</span>
+          <div class="detail">2nd rank in the programme. Thesis: <em>Bridging Fuzziness and Optimization: Frameworks for Relation Inequalities and Multi-Criteria Decision Systems</em></div>
         </li>
         <li>
           <span class="title">B.Tech in Computer Science and Engineering</span>
-          <span class="meta">SMVDU · 2017–2021 · CGPA 8.21</span>
+          <span class="meta">SMVDU &middot; 2017&ndash;2021 &middot; CGPA 8.21</span>
         </li>
       </ul>
     </section>
 
-    <!-- Experience -->
     <section class="section">
-      <h3><i class="fas fa-briefcase"></i> Experience</h3>
-      <ul class="compact-list">
-        <li>
-          <span class="title">Associate Software Engineer — Amdocs</span>
-          <span class="meta">Gurugram · Jul 2021 – Jun 2023</span>
-          <div class="detail">Built automation tools in C++ and Python for billing platforms; reduced manual QA effort by 90%.</div>
-        </li>
-        <li>
-          <span class="title">ML Intern — Stackfusion</span>
-          <span class="meta">Gurugram · May 2020 – Jul 2020</span>
-          <div class="detail">Fine-tuned YOLOv3, ResNet, and MobileNetSSD for vehicle detection pipelines.</div>
-        </li>
-      </ul>
-    </section>
-
-    <!-- Research Interests -->
-    <section class="section">
-      <h3><i class="fas fa-flask"></i> Research interests</h3>
-      <div class="tags">
-        <span class="tag">Test-Time Adaptation</span>
-        <span class="tag">Diffusion Models</span>
-        <span class="tag">Domain Generalization</span>
-        <span class="tag">Robust Computer Vision</span>
-        <span class="tag">Multi-View Learning</span>
-      </div>
-    </section>
-
-    <!-- Credentials -->
-       <section class="section">
       <h3><i class="fas fa-certificate"></i> Fellowships &amp; Credentials</h3>
       <ul class="compact-list">
         <li>
           <span class="title">JST LOTUS Programme Fellowship (1-Year Type)</span>
-          <span class="meta">2026 · Research stay at Osaka Metropolitan University, Japan (Jan 2027 – Jan 2028), hosted by Prof. Masakazu Iwamura</span>
+          <span class="meta">2026</span>
+          <div class="detail">Research stay at Osaka Metropolitan University, Japan (Jan 2027&ndash;Jan 2028), hosted by Prof. Masakazu Iwamura</div>
         </li>
         <li>
           <span class="title">UGC-NET (CS): Junior Research Fellowship</span>
-          <span class="meta">December 2024 · 99.95 percentile</span>
+          <span class="meta">December 2024 &middot; 99.95 percentile</span>
         </li>
         <li>
-          <span class="title">GATE CS (2022, 2025) · GATE DA (2025)</span>
+          <span class="title">GATE CS (2022, 2025) &middot; GATE DA (2025)</span>
           <span class="meta">Qualified</span>
         </li>
         <li>
           <span class="title">Granted Design Patent, IP India</span>
-          <span class="meta">2025 · Device for Producing Electricity Using Roof Air Ventilator (Design No. 440258-001)</span>
+          <span class="meta">2025</span>
+          <div class="detail">Device for Producing Electricity Using Roof Air Ventilator (Design No. 440258-001)</div>
         </li>
         <li>
           <span class="title">M.Tech Merit Certificate</span>
-          <span class="meta">2025 · Awarded for securing 2nd position in the M.Tech batch</span>
+          <span class="meta">2025</span>
+          <div class="detail">Awarded at the 22nd Convocation, MANIT Bhopal, for securing 2nd position in the M.Tech batch</div>
         </li>
       </ul>
     </section>
 
-  </div>
+    <section class="section">
+      <h3><i class="fas fa-chalkboard-teacher"></i> Teaching &amp; Mentoring</h3>
+      <ul class="compact-list">
+        <li>
+          <span class="title">Teaching Assistant, CSC-101: Programming with C and C++</span>
+          <span class="meta">IIT Roorkee &middot; 2025&ndash;Present</span>
+        </li>
+        <li>
+          <span class="title">Research mentor to M.Tech students</span>
+          <span class="meta">Machine Vision and Intelligence Lab &middot; 2025&ndash;Present</span>
+        </li>
+      </ul>
+    </section>
 
-  <footer class="footer">&copy; 2025 Udit Deo</footer>
+    <section class="section">
+      <h3><i class="fas fa-briefcase"></i> Experience</h3>
+      <ul class="compact-list">
+        <li>
+          <span class="title">Associate Software Engineer, Amdocs</span>
+          <span class="meta">Gurugram &middot; Jul 2021&ndash;Jun 2023</span>
+          <div class="detail">Built Python data-synchronization tools that cut manual effort by about 90%; designed database comparison and merging workflows.</div>
+        </li>
+        <li>
+          <span class="title">Machine Learning Intern, Stackfusion</span>
+          <span class="meta">Gurugram &middot; May 2020&ndash;Jul 2020</span>
+          <div class="detail">Fine-tuned MobileNet-SSD, ResNet and YOLOv3 for vehicle axle and licence-plate recognition.</div>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">&copy; 2026 Udit Deo &middot; Last updated December 2026</footer>
 </body>
 </html>
