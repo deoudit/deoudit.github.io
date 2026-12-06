@@ -64,7 +64,6 @@
             <a href="https://scholar.google.com/citations?user=uTstNTMAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Scholar</a>
             <a href="https://github.com/deoudit" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
             <a href="https://linkedin.com/in/deoudit98" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="assets/github_profile_resume.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> CV</a>
           </div>
         </div>
         <img src="assets/images/profile.jpg" class="profile-img" alt="Portrait of Udit Deo" width="120" height="120" />
@@ -74,11 +73,11 @@
     <section class="section">
       <h3><i class="fas fa-bullhorn"></i> News</h3>
       <ul class="news-list">
-        <li><span class="news-date">Jan 2027</span><span>Starting a one-year research stay at <strong>Osaka Metropolitan University</strong>, Japan, as a JST LOTUS Fellow.</span></li>
-        <li><span class="news-date">Oct 2026</span><span><em>Calibration Decides</em> accepted at <strong>ICVGIP 2026</strong>.</span></li>
-        <li><span class="news-date">Sept 2026</span><span>Selected for the <strong>JST LOTUS Programme Fellowship</strong> (Japan Science and Technology Agency).</span></li>
-        <li><span class="news-date">Sept 2026</span><span><em>CAST</em> published in <strong>Soft Computing</strong> (Springer).</span></li>
-        <li><span class="news-date">Jul 2025</span><span>Joined the PhD programme in CSE at <strong>IIT Roorkee</strong>.</span></li>
+        <li><span class="news-date">Jan 2027</span> <span>Starting a one-year research stay at <strong>Osaka Metropolitan University</strong>, Japan, as a JST LOTUS Fellow.</span></li>
+        <li><span class="news-date">Oct 2026</span> <span><em>Calibration Decides</em> accepted at <strong>ICVGIP 2026</strong>.</span></li>
+        <li><span class="news-date">Sept 2026</span> <span>Selected for the <strong>JST LOTUS Programme Fellowship</strong> (Japan Science and Technology Agency).</span></li>
+        <li><span class="news-date">Sept 2026</span> <span><a href="https://doi.org/10.1007/s00500-026-11565-8" target="_blank" rel="noopener"><em>CAST</em></a> published in <strong>Soft Computing</strong> (Springer).</span></li>
+        <li><span class="news-date">Jul 2025</span> <span>Joined the PhD programme in CSE at <strong>IIT Roorkee</strong>.</span></li>
       </ul>
     </section>
 
@@ -106,7 +105,19 @@
         <div class="pub-venue">ICVGIP 2026</div>
         <div class="pub-title">Calibration Decides: Adaptive Computation&rsquo;s Controller Signal Inverts under Distribution Shift</div>
         <div class="pub-meta"><strong>Udit Deo</strong>, Balasubramanian Raman</div>
+        <figure class="teaser">
+          <img src="assets/images/teaser-inversion.png" alt="Line plot of confidence advantage over random allocation versus corruption severity for four backbones: ViT-S and ViT-B fall below zero, while ViT-L and DeiT-S stay above it." width="842" height="674" loading="lazy" />
+          <figcaption>Models that lose calibration under shift (ViT-S, ViT-B) invert below random; models that stay calibrated (ViT-L, DeiT-S) do not.</figcaption>
+        </figure>
         <p class="pub-tldr">Under ImageNet-C corruption, confidence-guided token merging on ViTs becomes <em>worse than random</em> on up to 93% of corruption types at the highest severity, but only for backbones whose calibration degrades. The effect carries over to EViT and to segmentation under real adverse weather (ACDC).</p>
+        <div class="pub-links"><details class="bibtex"><summary><i class="fas fa-quote-right"></i> BibTeX</summary><pre>@inproceedings{deo2026calibration,
+  title     = {Calibration Decides: Adaptive Computation's Controller
+               Signal Inverts under Distribution Shift},
+  author    = {Deo, Udit and Raman, Balasubramanian},
+  booktitle = {Proceedings of the Indian Conference on Computer Vision,
+               Graphics and Image Processing (ICVGIP)},
+  year      = {2026}
+}</pre></details></div>
       </div>
       <div class="buttons">
         <a href="publications.html" class="btn btn-fill"><i class="fas fa-book-open"></i> All publications</a>
