@@ -1,12 +1,7 @@
-(function () {
-  var s = localStorage.getItem('theme');
-  if (s === 'dark' || (!s && window.matchMedia('(prefers-color-scheme: dark)').matches))
-    document.body.classList.add('dark-mode');
-})();
-
+// Theme is applied by an inline script at the top of <body> to avoid a flash of the light theme.
 function toggleTheme() {
   document.body.classList.toggle('dark-mode');
-  localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+  try { localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light'); } catch (e) {}
 }
 
 function toggleNav() {
